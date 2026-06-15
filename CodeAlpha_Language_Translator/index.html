@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Translator - CodeAlpha</title>
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow">
+        <div class="glow-sphere sphere-1"></div>
+        <div class="glow-sphere sphere-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-language logo-icon"></i>
+                <h1>CodeAlpha <span>Translator</span></h1>
+            </div>
+            <p class="subtitle">Translate text in real-time across 15+ major languages with crystal-clear output.</p>
+        </header>
+
+        <main class="translator-card">
+            <!-- Language Selection Controls -->
+            <div class="controls">
+                <div class="select-wrapper">
+                    <select id="source-lang" aria-label="Source Language">
+                        <option value="en">English (US)</option>
+                        <option value="es">Spanish (Español)</option>
+                        <option value="fr">French (Français)</option>
+                        <option value="de">German (Deutsch)</option>
+                        <option value="it">Italian (Italiano)</option>
+                        <option value="pt">Portuguese (Português)</option>
+                        <option value="ru">Russian (Русский)</option>
+                        <option value="zh">Chinese (中文)</option>
+                        <option value="ja">Japanese (日本語)</option>
+                        <option value="ko">Korean (한국어)</option>
+                        <option value="ar">Arabic (العربية)</option>
+                        <option value="hi">Hindi (हिन्दी)</option>
+                        <option value="tr">Turkish (Türkçe)</option>
+                        <option value="nl">Dutch (Nederlands)</option>
+                        <option value="pl">Polish (Polski)</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                </div>
+
+                <button id="swap-languages" class="icon-btn swap-btn" title="Swap Languages" aria-label="Swap Languages">
+                    <i class="fa-solid fa-right-left"></i>
+                </button>
+
+                <div class="select-wrapper">
+                    <select id="target-lang" aria-label="Target Language">
+                        <option value="es" selected>Spanish (Español)</option>
+                        <option value="en">English (US)</option>
+                        <option value="fr">French (Français)</option>
+                        <option value="de">German (Deutsch)</option>
+                        <option value="it">Italian (Italiano)</option>
+                        <option value="pt">Portuguese (Português)</option>
+                        <option value="ru">Russian (Русский)</option>
+                        <option value="zh">Chinese (中文)</option>
+                        <option value="ja">Japanese (日本語)</option>
+                        <option value="ko">Korean (한국어)</option>
+                        <option value="ar">Arabic (العربية)</option>
+                        <option value="hi">Hindi (हिन्दी)</option>
+                        <option value="tr">Turkish (Türkçe)</option>
+                        <option value="nl">Dutch (Nederlands)</option>
+                        <option value="pl">Polish (Polski)</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                </div>
+            </div>
+
+            <!-- Text Areas -->
+            <div class="text-container">
+                <div class="text-box source-box">
+                    <textarea id="source-text" placeholder="Enter text to translate..." maxlength="2000" spellcheck="true"></textarea>
+                    <div class="box-footer">
+                        <div class="utility-btns">
+                            <button id="clear-source" class="action-btn" title="Clear text"><i class="fa-solid fa-xmark"></i></button>
+                            <button id="speak-source" class="action-btn" title="Listen"><i class="fa-solid fa-volume-high"></i></button>
+                        </div>
+                        <span id="char-counter" class="char-count">0 / 2000</span>
+                    </div>
+                </div>
+
+                <div class="text-box target-box">
+                    <div class="translation-loader" id="loader">
+                        <div class="spinner"></div>
+                    </div>
+                    <textarea id="target-text" placeholder="Translation will appear here..." readonly></textarea>
+                    <div class="box-footer">
+                        <div class="utility-btns">
+                            <button id="copy-target" class="action-btn" title="Copy to clipboard"><i class="fa-solid fa-copy"></i><span class="tooltip">Copied!</span></button>
+                            <button id="speak-target" class="action-btn" title="Listen"><i class="fa-solid fa-volume-high"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main CTA button -->
+            <div class="action-wrapper">
+                <button id="translate-btn" class="primary-btn">
+                    <span>Translate Text</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 CodeAlpha Internship. Built with <i class="fa-solid fa-heart" style="color: #ff4a5a;"></i> by AI Intern.</p>
+        </footer>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
